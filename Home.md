@@ -2,24 +2,24 @@
 
 ## New games :
 
-### Where is the letter?
+* Where is the letter?
 
-### Fun with flags
+* Fun with flags
 
-### Frog race
+* Frog race
 
-### Biboule jump
+* Biboule jump
 
 ## Features
 
-### New heatmap (Teo Blachère)
+* New heatmap (Teo Blachère)
 
-### Shoot ratio (Sannara Ek)
+* Shoot ratio (Sannara Ek)
 
-### Press a key to exit a game (Peter Bardawil)
+* Press a key to exit a game (Peter Bardawil)
 
 ## Various translations and bug resolution
 
-### New language : Albanian (Johana Marku)
+* New language : Albanian (Johana Marku)
 
-Arabic revised (El Husseini Wafaa)
+* Arabic revised (El Husseini Wafaa)
