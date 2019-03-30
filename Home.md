@@ -2,13 +2,13 @@
 
 ## New games :
 
-* Where is the letter?
+* Biboule jump (Teo Blachère)
 
-* Fun with flags
+* Frog race (Sannara Ek)
 
-* Frog race
+* Fun with flags (Johana Marku)
 
-* Biboule jump
+* Where is the letter? (Didier Schwab)
 
 ## Features
 
