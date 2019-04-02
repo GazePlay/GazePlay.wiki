@@ -33,3 +33,7 @@
 * New language : Albanian (Johana MARKU)
 
 * Arabic revised (EL HUSSEINI Wafaa)
+
+## TESTS
+
+* Sébastien RIOU
