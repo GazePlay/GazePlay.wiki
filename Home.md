@@ -34,6 +34,6 @@
 
 * Arabic revised (EL HUSSEINI Wafaa)
 
-## TESTS
+## Tests
 
 * Sébastien RIOU
