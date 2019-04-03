@@ -16,6 +16,10 @@
 
 * Memory numbers (Didier SCHWAB)
 
+* Open Memory Letters (Didier SCHWAB)
+
+* Open Memory Numbers (Didier SCHWAB)
+
 ## Games improved
 
 * RushHour (TRUONG Hai Long)
