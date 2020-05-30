@@ -1,43 +1,10 @@
-# gazeplay 1.5
+# GazePlay Wiki
 
-## New games :
+## Tools for Developers
 
-* Biboule jump (Teo BLACHÈRE)
-
-* Frog race (Sannara EK)
-
-* Fun with flags (Johana MARKU)
-
-* Where is the letter? (Didier SCHWAB)
-
-* Where is the number? (Didier SCHWAB)
-
-* Memory letter (Didier SCHWAB)
-
-* Memory numbers (Didier SCHWAB)
-
-* Open Memory Letters (Didier SCHWAB)
-
-* Open Memory Numbers (Didier SCHWAB)
-
-## Games improved
-
-* RushHour (TRUONG Hai Long)
-
-## Features
-
-* New heatmap (Teo BLACHÈRE)
-
-* Shoot ratio (Sannara EK)
-
-* Press a key to exit a game (Peter BARDAWIL)
-
-## Various translations and bug resolution
-
-* New language : Albanian (Johana MARKU)
-
-* Arabic revised (EL HUSSEINI Wafaa)
-
-## Tests
-
-* Sébastien RIOU
+### Tobii
+* [ Tobii Pro Eye Tracker Manager](https://www.tobiipro.com/product-listing/eye-tracker-manager/)
+* [ Stream Engine 3.3.0 for Linux x64](https://developer.tobii.com/download-packages/stream-engine-3-3-0-for-linux-x64/)
+* [ Stream Engine 3.3.0 for macOS x86](https://developer.tobii.com/download-packages/stream-engine-3-3-0-for-macos-x86/)
+* [ Stream Engine 3.3.0 for Windows x64](https://developer.tobii.com/download-packages/stream-engine-3-3-0-for-windows-x64/)
+* [ Eitol tobii_eye_tracker_linux_installer github repo](https://github.com/Eitol/tobii_eye_tracker_linux_installer)
